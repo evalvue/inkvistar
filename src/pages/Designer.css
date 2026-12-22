@@ -1,0 +1,42 @@
+.shirt-editor{display:grid;grid-template-columns:230px minmax(360px,1fr) 230px;gap:18px;align-items:start}
+.shirt-editor>.designer-tools,.shirt-editor>.designer-summary{background:#fff;padding:20px;border:1px solid #e8e4dc}
+.shirt-editor>.designer-tools h3,.shirt-editor>.designer-summary h3{margin:4px 0 12px;font-family:Georgia,serif;font-size:17px;font-weight:400}
+.shirt-editor>.designer-tools h3:not(:first-child){margin-top:24px}
+.shirt-editor .upload-tool{min-height:48px;display:flex;align-items:center;justify-content:center;gap:9px;padding:10px;border:1px solid #b49a62;background:#fbfaf7;color:#332f25;font-size:12px;cursor:pointer}
+.shirt-editor .upload-tool svg,.shirt-editor .tool-button svg{width:16px;height:16px}
+.shirt-editor .upload-tool input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0,0,0,0)}
+.shirt-editor .upload-tool:focus-within{outline:2px solid #b49a62;outline-offset:2px}
+.tool-hint{margin:7px 0;color:#777;font-size:11px;line-height:1.5}
+.design-text-input{width:100%;height:40px;padding:0 10px;border:1px solid #d6d1c6}
+.text-colour-label{display:flex;align-items:center;justify-content:space-between;margin:9px 0;font-size:12px}
+.text-colour-label input{width:38px;height:30px;padding:2px;border:1px solid #ddd;background:white}
+.tool-button{min-height:39px;width:100%;display:flex;align-items:center;justify-content:center;gap:7px;padding:7px 9px;margin:6px 0;border:1px solid #dedbd4;background:#fff;color:#302f2b;font-size:11px}
+.tool-button:hover{border-color:#ad925a;background:#faf8f3}
+.tool-button-row{display:flex;gap:6px}.tool-button-row .tool-button{flex:1}
+.designer-colours{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}
+.designer-colours button{width:27px!important;height:27px!important;padding:0!important;border:2px solid white!important;outline:1px solid #ccc}
+.designer-colours button.selected{outline:2px solid #ae9258}
+.shirt-preview-panel{min-width:0;background:#f0eee9;border:1px solid #e4e0d7;padding:15px}
+.shirt-preview-topline{display:flex;justify-content:space-between;color:#5e594f;text-transform:uppercase;letter-spacing:.1em;font-size:10px}
+.shirt-workspace{height:620px;display:grid;place-items:center;position:relative;overflow:hidden}
+.shirt-view{display:none;position:relative;width:min(520px,100%);aspect-ratio:520/580}
+.shirt-view.is-visible{display:block;transform:perspective(1200px) rotateY(-2.5deg);transform-style:preserve-3d;filter:drop-shadow(0 13px 15px rgba(32,29,23,.16));transition:transform .25s ease}
+.shirt-view.is-visible:hover{transform:perspective(1200px) rotateY(0deg)}
+.shirt-artboard{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.shirt-view .canvas-container{position:absolute!important;inset:0;width:100%!important;height:100%!important;z-index:2}
+.shirt-view .canvas-container canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.shirt-view .canvas-container .lower-canvas{pointer-events:none}
+.shirt-view .canvas-container .upper-canvas{touch-action:none}
+.preview-help{text-align:center;margin:0 auto 7px;max-width:510px;color:#777;font-size:11px;line-height:1.5}
+.editor-message{margin:8px 0 0;padding:10px 12px;background:#fff;border-left:3px solid #b49a62;color:#49463e;font-size:12px;line-height:1.5}
+.shirt-editor>.designer-summary>p{font-family:Georgia,serif;font-size:16px}
+.shirt-editor>.designer-summary dl{margin:18px 0}
+.shirt-editor>.designer-summary dl div{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #eee;font-size:11px}
+.shirt-editor>.designer-summary dt{color:#777}.shirt-editor>.designer-summary dd{margin:0;text-align:right}
+.shirt-editor>.designer-summary .btn{width:100%;margin:6px 0;font-size:10px}
+.shirt-editor>.designer-summary .btn:disabled{opacity:.55;cursor:wait}
+.shirt-editor>.designer-summary .help-design{font-size:11px;color:#777;line-height:1.5}
+.shirt-editor>.designer-summary .help-design a{text-decoration:underline;color:#65512b}
+@media(max-width:1050px){.shirt-editor{grid-template-columns:220px minmax(0,1fr)}.shirt-editor>.designer-tools{order:0;grid-column:1}.shirt-editor>.shirt-preview-panel{order:0;grid-column:2;grid-row:1}.shirt-editor>.designer-summary{order:1;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:center}.shirt-editor>.designer-summary h3,.shirt-editor>.designer-summary>p,.shirt-editor>.designer-summary dl,.shirt-editor>.designer-summary .help-design{grid-column:1/-1}.shirt-editor>.designer-summary dl{display:flex;gap:22px;margin:0}.shirt-editor>.designer-summary .btn{margin:0}}
+@media(max-width:720px){.designer-page{padding:34px 14px}.designer-head{align-items:flex-start;gap:14px;flex-wrap:wrap}.designer-head h1{font-size:30px}.view-switch button{font-size:11px;padding:10px 14px}.shirt-editor{grid-template-columns:1fr}.shirt-editor>.designer-tools{order:2;grid-column:1}.shirt-editor>.shirt-preview-panel{order:1;grid-column:1;grid-row:auto}.shirt-editor>.designer-summary{order:3;grid-column:1;display:block}.shirt-editor>.designer-summary dl{display:block;margin:14px 0}.shirt-editor>.designer-summary .btn{margin:6px 0}.shirt-workspace{height:auto;min-height:0;padding:12px 0}.shirt-view{width:min(100%,480px)}}
+@media(max-width:420px){.shirt-preview-panel{padding:8px}.shirt-workspace{padding:8px 0}.shirt-editor>.designer-tools,.shirt-editor>.designer-summary{padding:15px}.designer-head h1{font-size:26px}}
